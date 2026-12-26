@@ -74,6 +74,10 @@ With **Aerobotix INSAT** (team **HRISSA**) we built our competition robot for **
   <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/maze-robot.webp" width="48%" alt="Maze-Solving Robot — ESP32, three ultrasonic sensors, encoder motors and a custom PCB with a live maze dashboard (solving method, matrix size, wall distance)">
   <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/vertebre.webp" width="48%" alt="Lumbar Spine Finite-Element Study — CT-based L4 reconstruction, 3D Slicer segmentation, facet angles and tropism, C3D10 tetrahedral mesh and Abaqus compression FEA">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-light-switch.webp" width="48%" alt="Smart Light Switch — ESP8266 connected wall switch with manual, web dashboard and remote IoT control of classroom lighting">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-rover.webp" width="48%" alt="Bluetooth Gamepad Rover — ESP32 rover driven by a PS3/PS4 gamepad over Bluepad32, with dual BTS7960 H-bridges, speed modes and joystick mix">
+</p>
 
 ### 🌐 Portfolio website
 
@@ -82,14 +86,9 @@ With **Aerobotix INSAT** (team **HRISSA**) we built our competition robot for **
 </p>
 
 <p align="center">
-  Single-file, dependency-free portfolio with education, experience, skills, projects and downloadable CVs (EN / FR)
+  Single-file, dependency-free portfolio with education, experience, skills, projects and a downloadable CV
   &nbsp;·&nbsp; <a href="https://hatem-bs4.github.io"><b>Visit site</b></a> &nbsp;·&nbsp; <a href="https://hatem-bs4.github.io/Hatem_Ben_Salha_CV.pdf"><b>Download CV</b></a>
 </p>
-
-**More things I've built**
-
-- **Smart Light Switch** — ESP8266 IoT light switch
-- **Bluetooth gamepad rover** — ESP32 rover driven by a gamepad with Bluepad32
 
 ---
 
