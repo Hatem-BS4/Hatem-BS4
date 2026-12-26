@@ -66,7 +66,7 @@ I'm also a **winner of the Aeroday 13th Edition CAD competition**.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Eurobot 2026 — Custom PCBs](https://github.com/Hatem-BS4/EUROBOT-2026-PSBs)** | Motor, servo, power-distribution and ESP32 boards designed for our Eurobot 2026 robot, with Gerber files ready for fabrication | `KiCad` · `ESP32` |
+| **[Eurobot 2026 — Custom PCBs](https://github.com/Hatem-BS4/EUROBOT-2026-PCBs)** | Motor, servo, power-distribution and ESP32 boards designed for our Eurobot 2026 robot, with Gerber files ready for fabrication | `KiCad` · `ESP32` |
 | **[Aerobotix LED Matrix](https://github.com/Hatem-BS4/LED-MATRIX-AEROBOTIX-IMPROVED-)** | ESP32 + FastLED controller for the club's 34 × 7 LED matrix: embedded web UI, Snake, two-phone Pong, ambient modes and an HTTP API | `ESP32` · `FastLED` · `C++` |
 | **FPV RC Car — Racing Wheel Control** | Real RC car driven with a PC racing wheel and pedals over Wi-Fi UDP, live video from a Raspberry Pi Zero 2 W, and RFID boost pads *(private repo)* | `ESP32` · `Raspberry Pi` · `Python` |
 | **[Portfolio website](https://hatem-bs4.github.io)** | Personal portfolio: education, experience, skills and projects | `HTML` · `CSS` · `JavaScript` |
