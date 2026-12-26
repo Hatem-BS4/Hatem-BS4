@@ -70,6 +70,10 @@ With **Aerobotix INSAT** (team **HRISSA**) we built our competition robot for **
   <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-fpv-car.webp" width="48%" alt="FPV RC Car — racing wheel control: a real RC car driven with a PC racing wheel and pedals over Wi-Fi UDP, live video from a Raspberry Pi Zero 2 W, RFID boost pads (private repo)">
   <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-air-quality.webp" width="48%" alt="Real-time Air Quality Monitor — ESP32 + MQ135 + DHT22 streaming to InfluxDB with a web dashboard, Android app and automated email alerts">
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/maze-robot.webp" width="48%" alt="Maze-Solving Robot — ESP32, three ultrasonic sensors, encoder motors and a custom PCB with a live maze dashboard (solving method, matrix size, wall distance)">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/vertebre.webp" width="48%" alt="Lumbar Spine Finite-Element Study — CT-based L4 reconstruction, 3D Slicer segmentation, facet angles and tropism, C3D10 tetrahedral mesh and Abaqus compression FEA">
+</p>
 
 ### 🌐 Portfolio website
 
@@ -86,26 +90,6 @@ With **Aerobotix INSAT** (team **HRISSA**) we built our competition robot for **
 
 - **Smart Light Switch** — ESP8266 IoT light switch
 - **Bluetooth gamepad rover** — ESP32 rover driven by a gamepad with Bluepad32
-
----
-
-## 🤖 Maze-solving robot
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/maze-robot.webp" width="640" alt="Maze-solving robot dashboard — live maze view with robot path and detected obstacles, controls for solving method, matrix size and wall distance; ESP32, three ultrasonic sensors, encoder motors and a custom PCB">
-</p>
-
-A small black robot built around an **ESP32** with **three ultrasonic sensors**, **encoder motors** and a **custom PCB**. Its dashboard lets me choose the **solving method**, **matrix size** and **wall distance**, and shows the robot's **live position, path and detected obstacles** as it moves through the maze.
-
----
-
-## 🦴 Lumbar spine finite-element study
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/vertebre.webp" width="640" alt="Lumbar spine finite-element study — 3D reconstruction of an L4 vertebra from CT with segmentation, facet angles and tropism analysis, C3D10 tetrahedral meshing and Abaqus compression">
-</p>
-
-An ongoing research project toward a **parametric 3D and finite-element model of the lumbar spine**. I segment vertebrae from CT data in **3D Slicer**, measure **3D facet-joint orientation (α/β angles and tropism)**, and build **C3D10 tetrahedral meshes** for compression and facet-loading studies in **Abaqus** — starting with L4 and working toward an intact **L4–L5** model.
 
 ---
 
