@@ -28,7 +28,7 @@ I'm a **mechatronics engineering student at INSAT** (National Institute of Appli
 - 📍 Based in Tunis, Tunisia
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/about-podium.webp" width="640" alt="Aerobotix INSAT team HRISSA on the podium — 1st place, Eurobot 2026">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/eurobot-team.webp" width="640" alt="Aerobotix INSAT (HRISSA) team with the robot and the Eurobot Senior 2026 national qualification 1st place sign">
 </p>
 
 ---
@@ -63,7 +63,7 @@ With **Aerobotix INSAT** (team **HRISSA**) we built our competition robot for **
 ## 🚀 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Hatem-BS4/EUROBOT-2026-PCBs"><img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-pcbs.webp" width="48%" alt="Eurobot 2026 — Custom PCBs: motor, servo, power and ESP32 boards in KiCad, Gerbers ready to fabricate"></a>
+  <a href="https://github.com/Hatem-BS4/EUROBOT-2026-PCBs"><img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-pcbs.webp" width="48%" alt="Eurobot 2026 — Custom PCBs: ESP32 main, motor and servo boards in KiCad, Gerbers ready to fabricate"></a>
   <a href="https://github.com/Hatem-BS4/LED-MATRIX-AEROBOTIX-IMPROVED-"><img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/project-led-matrix.webp" width="48%" alt="Aerobotix LED Matrix — ESP32 + FastLED 34 × 7 matrix with web UI, Snake, two-phone Pong, ambient modes and an HTTP API"></a>
 </p>
 <p align="center">
@@ -86,7 +86,26 @@ With **Aerobotix INSAT** (team **HRISSA**) we built our competition robot for **
 
 - **Smart Light Switch** — ESP8266 IoT light switch
 - **Bluetooth gamepad rover** — ESP32 rover driven by a gamepad with Bluepad32
-- **Lumbar spine finite element study** — CT-based L4 model, 3D segmentation, meshing and compression analysis in Abaqus
+
+---
+
+## 🤖 Maze-solving robot
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/maze-robot.webp" width="640" alt="Maze-solving robot dashboard — live maze view with robot path and detected obstacles, controls for solving method, matrix size and wall distance; ESP32, three ultrasonic sensors, encoder motors and a custom PCB">
+</p>
+
+A small black robot built around an **ESP32** with **three ultrasonic sensors**, **encoder motors** and a **custom PCB**. Its dashboard lets me choose the **solving method**, **matrix size** and **wall distance**, and shows the robot's **live position, path and detected obstacles** as it moves through the maze.
+
+---
+
+## 🦴 Lumbar spine finite-element study
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Hatem-BS4/Hatem-BS4/main/assets/vertebre.webp" width="640" alt="Lumbar spine finite-element study — 3D reconstruction of an L4 vertebra from CT with segmentation, facet angles and tropism analysis, C3D10 tetrahedral meshing and Abaqus compression">
+</p>
+
+An ongoing research project toward a **parametric 3D and finite-element model of the lumbar spine**. I segment vertebrae from CT data in **3D Slicer**, measure **3D facet-joint orientation (α/β angles and tropism)**, and build **C3D10 tetrahedral meshes** for compression and facet-loading studies in **Abaqus** — starting with L4 and working toward an intact **L4–L5** model.
 
 ---
 
